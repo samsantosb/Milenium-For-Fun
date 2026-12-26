@@ -1,0 +1,20 @@
+{
+  "name": "milenium-for-fun",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@vercel/blob": "^3.0.1",
+    "prettier": "^3.10.3",
+    "sql.js": "^1.13.0",
+    "three": "^0.180.0",
+    "vite": "^7.3.8"
+  }
+}
